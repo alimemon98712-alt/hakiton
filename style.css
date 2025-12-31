@@ -1,0 +1,200 @@
+    * {
+      box-sizing: border-box;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    body {
+      margin: 0;
+      background: #f1f1f1; /* dark green background */
+      font-family: system-ui, -apple-system, sans-serif;
+    }
+  /* Grund-Styling für die Seite */
+body {
+  background-color: #e8f9e9; /* Hellgrüner Hintergrund wie im Bild */
+  font-family: 'Arial', sans-serif;
+  padding: 50px;
+}
+
+
+
+.apply-btn:hover {
+  opacity: 0.9;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Inter, Arial, sans-serif;
+}
+
+/* HERO SECTION */
+.hero-section {
+  background-color: #e9ffd9;
+  margin-top: 30px;
+  top: -60px; /* light green */
+  padding: 40px 20px 80px
+}
+/* GLOBAL PADDING */
+.padding-global {
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* HERO CONTAINER */
+.hero-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  text-align: center;
+}
+
+/* TEXT WRAPPER *
+
+
+/* MAIN HEADING */
+.heading-2 {
+  font-size: 64px;
+  font-weight: 800;
+  color: #1f2a00;
+  line-height: 1.1;
+  margin-bottom: 24px;
+  margin-top: -120px;
+}
+
+/* PARAGRAPH */
+.text-size-medium {
+  font-size: 18px;
+  color: #2f3a00;
+  line-height: 1.6;
+  margin-bottom: 40px;
+}
+
+/* BUTTON */
+.button {
+  display: inline-block;
+  background-color: #2b3a00;
+  color: #ffffff;
+  padding: 16px 40px;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+/* BUTTON HOVER */
+.button:hover {
+  background-color: #1f2a00;
+  transform: translateY(-2px);
+}
+
+/* OPTIONAL: RIVE ANIMATION CENTER */
+.hero-graphic {
+  margin-top: 60px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .heading-2 {
+    font-size: 40px;
+  }
+
+  .text-size-medium {
+    font-size: 16px;
+  }
+}
+
+.text-cont{
+    text-align: center;
+    font-size: 60px;
+    color: #2f3a00;
+}
+.p{
+    text-align: center;
+    font-size: 20px;
+}
+/* Grund-Styling */
+body {
+    background-color: #e8f9e9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    font-family: 'Arial Black', sans-serif;
+}
+
+/* Hauptkarte */
+.card {
+    background-color: #5bb381; /* Das Grün aus dem Bild */
+    width: 600px;
+    border-radius: 40px;
+    padding: 40px;
+    position: relative;
+    overflow: hidden;
+    color: #1e220a;
+}
+
+/* Styling für den "THREE WEEKS" Effekt */
+.header-text-container {
+    margin-bottom: 40px;
+}
+
+.text-row {
+    background-color: #1e220a; /* Dunkler Hintergrund für Text */
+    color: #f1e31c; /* Gelber Text */
+    display: inline-block;
+    padding: 5px 10px;
+    font-size: 40px;
+    line-height: 1;
+    text-transform: uppercase;
+}
+
+.row-1 { margin-left: -40px; } /* Schiebt Text nach links aus der Karte */
+.row-2 { margin-left: 100px; margin-top: 5px; } /* Versetzt in der Mitte */
+.row-3 { position: absolute; right: -20px; top: 40px; } /* Rechts oben */
+
+/* Content Bereich */
+.card-body {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+}
+
+.text-content {
+    max-width: 60%;
+}
+
+.text-content h1 {
+    font-size: 40px;
+    margin-bottom: 15px;
+    line-height: 1.1;
+    color: #1e220a;
+}
+
+.text-content p {
+    font-family: 'Arial', sans-serif;
+    font-size: 18px;
+    font-weight: bold;
+    line-height: 1.4;
+    color: #1e220a;
+}
+
+/* Illustration Styling */
+.illustration img {
+    width: 300px;
+    height: 100px;
+    size: 60px;
+    /* Falls du kein Bild hast, dient dies als Platzhalter */
+}
+
+/* Responsive Anpassung */
+@media (max-width: 650px) {
+    .card { width: 90%; padding: 20px; }
+    .text-row { font-size: 25px; }
+    .card-body { flex-direction: column; align-items: flex-start; }
+    .text-content { max-width: 100%; }
+}
